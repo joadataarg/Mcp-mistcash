@@ -1,0 +1,36 @@
+{
+  "name": "mcp-mistcash",
+  "version": "1.0.0",
+  "description": "MCP Server for MIST.cash SDK - Private payments on Starknet",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "watch": "tsx watch src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mcp",
+    "mistcash",
+    "starknet",
+    "privacy",
+    "payments"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "@mistcash/sdk": "latest",
+    "@mistcash/crypto": "latest",
+    "@mistcash/config": "latest",
+    "starknet": "^6.0.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
